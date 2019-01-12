@@ -1,4 +1,4 @@
-  Good morning/afternoon, everyone. Welcome to visit Shanghai Jiao Tong University’s 120th Anniversary Special Exhibition Hall. I am today`s student guide XXX from the School of XXX.
+*   Good morning/afternoon, everyone. Welcome to visit Shanghai Jiao Tong University’s 120th Anniversary Special Exhibition Hall. I am today`s student guide XXX from the School of XXX.
   Now we are at the preface hall. Here on the ground, you can see some memorable years.
   In 1896, Xuanhuai Sheng established the Nanyang College. In 1921, Gongchuo Ye reformed and combined four Universities in Shanghai, Tangshan and Beijing to be affiliated to the Transportation department and addressed the united university as Jiaotong University. In 2005, the original Shanghai Jiaotong University merged with the Shanghai Second Medical University, which greatly enhanced the comprehensive strength of our university.
   Overall, SJTU has gone through 122 years and remains the motto of “Responsibility and Gratitude”, which encourages students to devote themselves in reviving our country.
